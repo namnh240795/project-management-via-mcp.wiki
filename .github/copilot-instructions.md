@@ -86,7 +86,7 @@ Follow the established patterns in `_Sidebar.md`:
 - Use kebab-case with numbered prefixes: `02-srs-system-features.md`, `04-infrastructure-getting-started.md`
 - Root-level files for GitHub Wiki compatibility
 - Special files use underscore prefix: `_Sidebar.md`, `_Footer.md`
-- **Exception**: Home.md mentions snake_case - verify naming convention consistency
+- **Important**: Use kebab-case consistently (Home.md incorrectly mentions snake_case)
 
 ### Content Patterns
 
@@ -94,6 +94,7 @@ Follow the established patterns in `_Sidebar.md`:
 - **Mermaid diagrams**: Complex diagrams use journey maps and flowcharts (see `Home.md` for examples)
 - **Badge integration**: Use GitHub shields for repository links and status indicators
 - **Centered content**: Use `<div align="center">` for headers and badges
+- **Cross-references**: Link to related sections within documents using anchor-style links (e.g., `[Data Architecture](03-architecture-technical-documentation#data-architecture)`)
 
 ### Testing Documentation References
 
@@ -106,6 +107,23 @@ This wiki documents a GitHub-centric workflow. When updating:
 - Reference GitHub UI elements and terminology
 - Assume familiarity with GitHub Issues, Projects, and repository management
 - Consider MCP integration patterns for automation
+
+## Development Workflow
+
+### Documentation Status
+
+Most files are in early development with placeholder content (`_Describe..._` sections). This indicates planned structure without implementation details yet.
+
+### Key Development Files
+
+- `_Sidebar.md` - Central navigation with emoji categorization and GitHub repository links
+- `_Footer.md` - Consistent footer with copyright and maintainer information
+- `Home.md` - Landing page with comprehensive badges, Mermaid journey diagrams, and quick navigation
+- `03-architecture-technical-documentation.md` - Core technical architecture (currently mostly placeholders)
+
+### Testing References
+
+E2E testing documented with `npm run test:e2e` command pattern in `05-testing-e2e.md`.
 
 ## Common Tasks
 
