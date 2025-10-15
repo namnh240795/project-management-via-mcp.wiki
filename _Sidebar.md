@@ -25,6 +25,7 @@
 ## 🏗️ Architecture
 
 - [📄 Technical Documentation](03-architecture-technical-documentation)
+- [🗃️ Data Models](03-architecture-data-models)
 
 ## 🌐 Infrastructure
 
@@ -35,6 +36,7 @@
 ### Backend
 
 - [⚙️ Backend Services](05-backend-services)
+- [📡 API Specification](05-api-specification)
 
 ### Frontend
 

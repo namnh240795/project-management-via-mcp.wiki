@@ -41,6 +41,10 @@ The project **documents** a system that integrates with GitHub via Model Context
 
 **Note**: This is a documentation-only wiki. There is no MCP server implementation in this repository.
 
+### Development State
+
+Many documentation files are in early stages with placeholder content marked by `_Describe..._` sections. This indicates areas where content is planned but not yet implemented.
+
 ### Service Architecture
 
 The system follows a service-oriented architecture:
@@ -82,6 +86,14 @@ Follow the established patterns in `_Sidebar.md`:
 - Use kebab-case with numbered prefixes: `02-srs-system-features.md`, `04-infrastructure-getting-started.md`
 - Root-level files for GitHub Wiki compatibility
 - Special files use underscore prefix: `_Sidebar.md`, `_Footer.md`
+- **Exception**: Home.md mentions snake_case - verify naming convention consistency
+
+### Content Patterns
+
+- **Placeholder sections**: Use `_Describe..._` format for incomplete content (e.g., `_Describe the purpose of the project._`)
+- **Mermaid diagrams**: Complex diagrams use journey maps and flowcharts (see `Home.md` for examples)
+- **Badge integration**: Use GitHub shields for repository links and status indicators
+- **Centered content**: Use `<div align="center">` for headers and badges
 
 ### Testing Documentation References
 
@@ -101,3 +113,5 @@ This wiki documents a GitHub-centric workflow. When updating:
 - **Updating architecture docs**: Focus on `03-architecture-technical-documentation.md` for MCP integration details
 - **Documenting new features**: Add to `02-srs-system-features.md` with GitHub integration context
 - **Infrastructure changes**: Update `04-infrastructure-getting-started.md` with installation/configuration steps
+- **Updating Home.md**: Main landing page with comprehensive structure including badges, Mermaid diagrams, and quick navigation
+- **Managing placeholders**: Replace `_Describe..._` sections with actual content as it becomes available
