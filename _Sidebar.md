@@ -13,36 +13,36 @@
 ## 📖 Introduction
 
 - [🏠 Home](Home)
-- [📋 Introduction](01-introduction/introduction)
+- [📋 Introduction](01-introduction)
 
 ## 📝 SRS (Software Requirements)
 
-- [📈 Overall Description](02-srs/overall_description)
-- [📦 System Features](02-srs/system_features)
-- [🔗 External Interface Requirements](02-srs/external_interface_requirements)
-- [⚙️ Non-Functional Requirements](02-srs/non_functional_requirements)
+- [📈 Overall Description](02-srs-overall-description)
+- [📦 System Features](02-srs-system-features)
+- [🔗 External Interface Requirements](02-srs-external-interface-requirements)
+- [⚙️ Non-Functional Requirements](02-srs-non-functional-requirements)
 
 ## 🏗️ Architecture
 
-- [📄 Technical Documentation](03-architecture/technical_documentation)
+- [📄 Technical Documentation](03-architecture-technical-documentation)
 
 ## 🌐 Infrastructure
 
-- [🚀 Getting Started](04-infrastructure/getting_started)
+- [🚀 Getting Started](04-infrastructure-getting-started)
 
 ## 🗂️ Projects Structure
 
 ### Backend
 
-- [⚙️ Backend Services](05-projects-structure/backend/backend_services)
+- [⚙️ Backend Services](05-backend-services)
 
 ### Frontend
 
-- [🎨 Frontend Services](05-projects-structure/frontend/frontend_services)
+- [🎨 Frontend Services](05-frontend-services)
 
 ### Testing
 
-- [🧪 E2E Testing](05-projects-structure/testing/e2e_testing)
+- [🧪 E2E Testing](05-testing-e2e)
 
 ---
 

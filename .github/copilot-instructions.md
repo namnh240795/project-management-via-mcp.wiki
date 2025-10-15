@@ -6,15 +6,15 @@ This is a **GitHub Wiki repository** for documenting a project management system
 
 ## Wiki Structure & Conventions
 
-### Numbered Section Organization
+### Flattened File Organization
 
-Documentation is organized in numbered folders representing logical phases:
+Documentation uses a flattened structure with numbered prefixes for logical organization:
 
-- `01-introduction/` - Project overview, purpose, scope, and definitions
-- `02-srs/` - Software Requirements Specification (SRS) documents
-- `03-architecture/` - Technical architecture and MCP integration details
-- `04-infrastructure/` - Installation, configuration, and getting started guides
-- `05-projects-structure/` - Detailed service documentation (backend, frontend, testing)
+- `01-introduction.md` - Project overview, purpose, scope, and definitions
+- `02-srs-*.md` - Software Requirements Specification (SRS) documents
+- `03-architecture-*.md` - Technical architecture and MCP integration details
+- `04-infrastructure-*.md` - Installation, configuration, and getting started guides
+- `05-*-services.md` - Detailed service documentation (backend, frontend, testing)
 
 ### Navigation Files
 
@@ -23,11 +23,11 @@ Documentation is organized in numbered folders representing logical phases:
 
 ### Documentation Pattern
 
-Each section follows a consistent structure:
+Each file follows a consistent naming structure:
 
-- Section folder contains `README.md` as index
-- Individual topic files use lowercase snake_case names (e.g., `system_features.md`)
-- Cross-references use relative wiki links: `[Link Text](path/to/Page)` without `.md`
+- Files use numbered prefixes with descriptive names (e.g., `02-srs-system-features.md`)
+- Cross-references use wiki links without `.md` extension: `[Link Text](filename-without-extension)`
+- All files are in the root directory for GitHub Wiki compatibility
 
 ## Key Architecture Concepts
 
@@ -71,21 +71,21 @@ The system follows a service-oriented architecture:
 Follow the established patterns in `_Sidebar.md`:
 
 ```markdown
-- [📈 Overall Description](02-srs/overall_description)
-- [⚙️ Backend Services](05-projects-structure/backend/backend_services)
+- [📈 Overall Description](02-srs-overall-description)
+- [⚙️ Backend Services](05-backend-services)
 ```
 
 ## Working with This Wiki
 
 ### File Naming
 
-- Use lowercase with snake_case: `system_features.md`, `getting_started.md`
-- Section READMEs stay as `README.md`
+- Use kebab-case with numbered prefixes: `02-srs-system-features.md`, `04-infrastructure-getting-started.md`
+- Root-level files for GitHub Wiki compatibility
 - Special files use underscore prefix: `_Sidebar.md`, `_Footer.md`
 
 ### Testing Documentation References
 
-E2E test command pattern: `npm run test:e2e` (see `05-projects-structure/testing/e2e_testing.md`)
+E2E test command pattern: `npm run test:e2e` (see `05-testing-e2e.md`)
 
 ### GitHub Workflow Integration
 
@@ -97,7 +97,7 @@ This wiki documents a GitHub-centric workflow. When updating:
 
 ## Common Tasks
 
-- **Adding a new documentation page**: Create file in appropriate numbered folder, add entry to `_Sidebar.md`, follow existing naming/emoji conventions
-- **Updating architecture docs**: Focus on `03-architecture/technical_documentation.md` for MCP integration details
-- **Documenting new features**: Add to `02-srs/system_features.md` with GitHub integration context
-- **Infrastructure changes**: Update `04-infrastructure/getting_started.md` with installation/configuration steps
+- **Adding a new documentation page**: Create file with appropriate numbered prefix, add entry to `_Sidebar.md`, follow existing naming/emoji conventions
+- **Updating architecture docs**: Focus on `03-architecture-technical-documentation.md` for MCP integration details
+- **Documenting new features**: Add to `02-srs-system-features.md` with GitHub integration context
+- **Infrastructure changes**: Update `04-infrastructure-getting-started.md` with installation/configuration steps

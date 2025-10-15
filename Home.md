@@ -26,36 +26,45 @@ This project documents a **GitHub-centric project management system** that lever
 
 ## 🗺️ Documentation Structure
 
-### [📖 Introduction](01-introduction/introduction)
+### [📖 Introduction](01-introduction)
+
 Get started with project overview, purpose, scope, and key definitions.
 
-### [📝 Software Requirements Specification (SRS)](02-srs/README)
+### 📝 Software Requirements Specification (SRS)
+
 Detailed requirements documentation including:
-- [📈 Overall Description](02-srs/overall_description) - Product perspective and functions
-- [📦 System Features](02-srs/system_features) - Core features and capabilities
-- [🔗 External Interface Requirements](02-srs/external_interface_requirements) - Interface specifications
-- [⚙️ Non-Functional Requirements](02-srs/non_functional_requirements) - Performance and quality attributes
 
-### [🏗️ Architecture](03-architecture/README)
+- [📈 Overall Description](02-srs-overall-description) - Product perspective and functions
+- [📦 System Features](02-srs-system-features) - Core features and capabilities
+- [🔗 External Interface Requirements](02-srs-external-interface-requirements) - Interface specifications
+- [⚙️ Non-Functional Requirements](02-srs-non-functional-requirements) - Performance and quality attributes
+
+### 🏗️ Architecture
+
 Technical architecture and implementation details:
-- [📄 Technical Documentation](03-architecture/technical_documentation) - System architecture and MCP integration
 
-### [🌐 Infrastructure](04-infrastructure/README)
+- [📄 Technical Documentation](03-architecture-technical-documentation) - System architecture and MCP integration
+
+### 🌐 Infrastructure
+
 Setup and deployment guides:
-- [🚀 Getting Started](04-infrastructure/getting_started) - Installation and configuration
 
-### [🗂️ Projects Structure](05-projects-structure/README)
+- [🚀 Getting Started](04-infrastructure-getting-started) - Installation and configuration
+
+### 🗂️ Projects Structure
+
 Detailed service documentation:
-- [⚙️ Backend Services](05-projects-structure/backend/backend_services) - Backend architecture
-- [🎨 Frontend Services](05-projects-structure/frontend/frontend_services) - Frontend architecture
-- [🧪 E2E Testing](05-projects-structure/testing/e2e_testing) - Testing strategies
+
+- [⚙️ Backend Services](05-backend-services) - Backend architecture
+- [🎨 Frontend Services](05-frontend-services) - Frontend architecture
+- [🧪 E2E Testing](05-testing-e2e) - Testing strategies
 
 ## 🚀 Quick Start
 
-1. **New to the project?** Start with the [Introduction](01-introduction/introduction)
-2. **Looking for features?** Check [System Features](02-srs/system_features)
-3. **Ready to install?** Follow the [Getting Started](04-infrastructure/getting_started) guide
-4. **Need technical details?** Dive into [Technical Documentation](03-architecture/technical_documentation)
+1. **New to the project?** Start with the [Introduction](01-introduction)
+2. **Looking for features?** Check [System Features](02-srs-system-features)
+3. **Ready to install?** Follow the [Getting Started](04-infrastructure-getting-started) guide
+4. **Need technical details?** Dive into [Technical Documentation](03-architecture-technical-documentation)
 
 ## 🤝 Contributing
 
