@@ -30,6 +30,42 @@ This project documents a **GitHub-centric project management system** that lever
 
 Get started with project overview, purpose, scope, and key definitions.
 
+<div style="height: 200px;">
+
+```mermaid
+journey
+    title User Journey - Project Management via MCP Wiki
+
+    section 📖 Discovery & Learning
+      Find project documentation: 5: Developer, Reader
+      Browse wiki homepage: 4: Developer, Reader
+      Read introduction: 5: Developer, Reader
+      Explore system features: 4: Developer, Reader
+
+    section 🛠️ Development Workflow
+      Set up development environment: 3: Developer
+      Read technical documentation: 5: Developer
+      Implement MCP integration: 2: Developer
+      Test implementation: 3: Developer
+      Manage GitHub projects: 4: Developer
+
+    section ✍️ Documentation Management
+      Access GitHub wiki: 5: Contributor
+      Create new documentation: 4: Contributor
+      Update existing content: 5: Contributor
+      Review and publish: 4: Contributor
+      Maintain consistency: 3: Contributor
+
+    section 🔍 Information Consumption
+      Search for specific topics: 4: Reader
+      Follow getting started guide: 5: Reader
+      Read architecture details: 3: Reader
+      Check API documentation: 4: Reader
+      Find troubleshooting info: 3: Reader
+```
+
+</div>
+
 ### 📝 Software Requirements Specification (SRS)
 
 Detailed requirements documentation including:
