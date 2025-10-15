@@ -1,16 +1,60 @@
 <!-- _Sidebar.md: Custom navigation for the wiki_ -->
 
-# 📚 Wiki Navigation
+<div align="center">
+
+# 🎯 Project Management via MCP
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-blue?logo=github)](https://github.com/namnh240795/project-management-via-mcp)
+
+</div>
+
+---
+
+## 📖 Introduction
 
 - [🏠 Home](Home)
-- [🚀 Getting Started](Getting-Started)
-- [👤 User Guide](User-Guide)
-- [🛠 Developer Guide](Developer-Guide)
-- [📦 System Features](System-Features)
-- [📄 Technical Documentation](Technical-Documentation)
-- [🔗 External Interface Requirements](External-Interface-Requirements)
-- [📈 Overall Description](Overall-Description)
-- [⚙️ Non-Functional Requirements](Non-Functional-Requirements)
+- [📋 Introduction](01-introduction/introduction)
+
+## 📝 SRS (Software Requirements)
+
+- [📈 Overall Description](02-srs/overall_description)
+- [📦 System Features](02-srs/system_features)
+- [🔗 External Interface Requirements](02-srs/external_interface_requirements)
+- [⚙️ Non-Functional Requirements](02-srs/non_functional_requirements)
+
+## 🏗️ Architecture
+
+- [📄 Technical Documentation](03-architecture/technical_documentation)
+
+## 🌐 Infrastructure
+
+- [🚀 Getting Started](04-infrastructure/getting_started)
+
+## 🗂️ Projects Structure
+
+### Backend
+
+- [⚙️ Backend Services](05-projects-structure/backend/backend_services)
+
+### Frontend
+
+- [🎨 Frontend Services](05-projects-structure/frontend/frontend_services)
+
+### Testing
+
+- [🧪 E2E Testing](05-projects-structure/testing/e2e_testing)
+
+---
+
+## 📚 Guides
+
+- [👤 User Guide](guides/User-Guide)
+- [🛠 Developer Guide](guides/Developer-Guide)
+
+---
+
+## 📑 Additional Resources
+
 - [📑 Appendix](Appendix)
 - [🤖 Copilot Instructions](Copilot-Instructions)
 
